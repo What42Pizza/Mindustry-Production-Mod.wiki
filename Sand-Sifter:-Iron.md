@@ -1,8 +1,10 @@
 ## Sand Sifter: Iron
-Sifts iron out of large amounts of sand.
+Sifts Iron out of large amounts of Sand.
 
-- Input: 20 Sand (20 Sand / sec)
-- Output: 1 Iron (0.5 Iron / sec)
+- Input:
+  - 20 Sand (20 Sand / sec)
+- Output:
+  - 1 Iron (0.5 Iron / sec)
 - Craft time: 2 Seconds
 - Power usage: 45
 - Build cost:
