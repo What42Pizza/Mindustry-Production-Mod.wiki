@@ -1,9 +1,9 @@
 ## Large Steel Wall
-A wall made of hard steel.
+A large wall made of hard steel.
 
-- Health: 500
+- Health: 2000
 - Build cost:
-  - 6 Steel
-- Size: 1x1
-- Research: Titanium Wall
+  - 24 Steel
+- Size: 2x2
+- Research: Steel Wall
 - Category: Defense
