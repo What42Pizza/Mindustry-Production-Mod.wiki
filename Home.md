@@ -1,2 +1,3 @@
 Welcome to the Production Mod wiki!
-I'm just testing this out
+
+Here you can find all the documentation of Production Mod.
