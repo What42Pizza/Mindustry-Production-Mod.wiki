@@ -13,5 +13,5 @@ Turns copper and lead into scrap.
   - 15 Lead
 - Item capacity: 5
 - Size: 2x2
-- Research: Silicon Smelter
+- Research: Puvlerizer
 - Category: crafting
