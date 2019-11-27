@@ -12,5 +12,5 @@ Sifts Titanium out of large amounts of Sand.
   - 15 Lead
 - Item capacity: 100
 - Size: 2x2
-- Research: Silicon Smelter
+- Research: Sand Sifter: Iron
 - Category: crafting
